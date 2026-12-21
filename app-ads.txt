@@ -1,0 +1,2 @@
+# AdMob hesabı açılınca AdMob > Uygulamalar > app-ads.txt'deki satır buraya yazılır, ör.:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
